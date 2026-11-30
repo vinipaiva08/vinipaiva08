@@ -1,6 +1,6 @@
-# Hi 👋, I'm Vinícius Paiva
+# Hi there 👋
 
-🚀 **Trying to be an Ethical Hacker | Java, CSS & HTML**  
+🚀 **I'm Vinícius, an starter Ethical Hacker**  
 🇧🇷 Brazil
  
 I’m deeply focused on **cybersecurity, ethical hacking, vulnerability analysis, and programming**.
@@ -20,12 +20,6 @@ I’m deeply focused on **cybersecurity, ethical hacking, vulnerability analysis
 ### DevOps & Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
----
-
-## 🚀 Philosophy
-
-> _"In a world built on connections, true security lies not in building walls, but in understanding what lies beyond them."_
 
 ---
 
