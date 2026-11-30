@@ -24,16 +24,6 @@ I’m deeply focused on **cybersecurity, ethical hacking, vulnerability analysis
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=vinipaiva08&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vinipaiva08&layout=compact&theme=tokyonight" />
-</p>
-
-
----
-
 ## 🚀 Philosophy
 
 > _"In a world built on connections, true security lies not in building walls, but in understanding what lies beyond them."_
