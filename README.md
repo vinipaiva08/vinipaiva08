@@ -5,7 +5,6 @@
  
 I’m deeply focused on **cybersecurity, ethical hacking, vulnerability analysis, and programming**.
 
----
 
 ## 🛠️ Tech Stack
 
